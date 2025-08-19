@@ -1,0 +1,1 @@
+Antes do merge precisaríamos sincronizar o repositório remoto para que não haja conflitos com outra atualização realizada por outra pessoa, poderia ser corrigido utilizando git fetch para sincronização antes do merge, e em caso de conflitos, precisa alterar o arquivo manualmente para correção!

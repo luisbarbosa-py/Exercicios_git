@@ -1,0 +1,68 @@
+Welcome to the Interactive Git Simulator!
+Type 'git init' to start or 'help' to see available commands.
+$ git init
+Initialized empty Git repository
+$ touch README.md
+Created file: README.md
+$ git add [README.md]
+File [README.md] not found in working directory
+$ git add *
+File * not found in working directory
+$ git add .
+Added all files to staging area
+$ git commit -m "readme adicionado"
+[master 28f7da2] readme adicionado
+$ git branch [feature1]
+Created branch '[feature1]'
+$ git chekout [feature1]
+Git command not supported: chekout
+$ git checkout [feature1]
+Switched to branch '[feature1]'
+$ touch feature1.py
+Created file: feature1.py
+$ git add .
+Added all files to staging area
+$ git commit -m "feature1 concluida"
+[[feature1] bc3e50a] feature1 concluida
+$ git checkout [master]
+Error: Branch '[master]' does not exist
+$ git branch
+master * [feature1]
+$ git branch [master]
+Created branch '[master]'
+$ git checkout [master]
+Switched to branch '[master]'
+$ git merge [feature1]
+Merged branch '[feature1]' into [master]
+$ git checkou [feature2]
+Git command not supported: checkou
+$ git checkout [feature2]
+Error: Branch '[feature2]' does not exist
+$ git branch [feature2]
+Created branch '[feature2]'
+$ git checkout [feature2]
+Switched to branch '[feature2]'
+$ touch feature2.py
+Created file: feature2.py
+$ git commit -m "feature2 concluido"
+Nothing to commit, working tree clean
+$ git checkout [master]
+Switched to branch '[master]'
+$ git merge [feature2]
+Merged branch '[feature2]' into [master]
+$ git branch[feature3]
+Git command not supported: branch[feature3]
+$ git branch [feature3]
+Created branch '[feature3]'
+$ git checkout [feature3]
+Switched to branch '[feature3]'
+$ touch feature3.py
+Created file: feature3.py
+$ git commit -m "feature3 concluida"
+Nothing to commit, working tree clean
+$ git status
+On branch [feature3] Untracked files: README.md feature1.py feature2.py feature3.py
+$ git checkout [master]
+Switched to branch '[master]'
+$ git merge [feature3]
+Merged branch '[feature3]' into [master]
